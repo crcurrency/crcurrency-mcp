@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.crcurrency/crypto",
+  "description": "Live crypto prices, market data and conversions for AI agents. Read-only, no API key.",
+  "repository": {
+    "url": "https://github.com/crcurrency/crcurrency-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://crcurrency.com/crypto-mcp-server",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://crcurrency.com/mcp"
+    }
+  ]
+}
