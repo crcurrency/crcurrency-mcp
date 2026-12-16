@@ -1,5 +1,7 @@
 # CrCurrency Crypto MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-crcurrency-crcurrency-mcp-cfac5464/badge.svg)](https://www.tensorblock.co/mcp/servers/github-crcurrency-crcurrency-mcp-cfac5464)
+
 Free, read-only MCP server with live prices, market data and conversions for thousands of cryptocurrencies. No API key, no account, no wallet access.
 
 - Remote URL: https://crcurrency.com/mcp
